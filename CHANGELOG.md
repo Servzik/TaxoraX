@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.0 (20 December 2026)
+
+**Online version**
+- TaxoraX now opens at <https://servzik.github.io/TaxoraX/>, with nothing to install.
+- The whole tax engine runs inside your browser. Your return and documents are never uploaded.
+- Your returns are kept in that browser, encrypted with your passphrase. The app says when they are not backed up yet, and where they are kept.
+- Backups move between the online and desktop versions.
+- Only one tab can be open at a time, so two tabs can't overwrite each other.
+- Scanned PDFs need the desktop version.
+
+**Other**
+- Releases are tested and published automatically.
+
 ## 1.0.0 (20 December 2026)
 
 First public release.

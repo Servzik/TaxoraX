@@ -27,6 +27,14 @@ python -m venv .venv
 
 On macOS or Linux, use `.venv/bin/python`.
 
+## The online version
+
+```powershell
+.venv\Scripts\python tools\build_web.py --serve 8777
+```
+
+Then open <http://127.0.0.1:8777/TaxoraX/>. It uses the same `ui/`, `api/`, `engine/` and `rules/` as the desktop app; `web/` holds only what differs. Pushing to `main` publishes it once the tests pass.
+
 ## Changing a tax rule
 
 1. Rates, limits and dates live in `rules/`, not in the code. Every rule needs a link to its source, ideally an official one.

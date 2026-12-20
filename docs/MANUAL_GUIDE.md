@@ -17,7 +17,7 @@ You only need the ones that match your income.
 
 ## 2. Start your return
 
-1. Open TaxoraX and create your vault with a passphrase of at least 12 characters. It cannot be recovered, so write it down somewhere safe.
+1. Open TaxoraX, [online](https://servzik.github.io/TaxoraX/) or on your desktop, and create your vault with a passphrase of at least 12 characters. It cannot be recovered, so write it down somewhere safe.
 2. Choose **Start my return**, pick the year, and tick the kinds of income you had.
 3. Use **Read documents** to fill in amounts from your PDFs and Excel files. Check each amount, then accept the ones you want.
 4. Answer the remaining questions. **Where do I find this?** shows the exact report and row.
@@ -50,4 +50,5 @@ To check against a return you have already filed, choose **Enter portal totals**
 
 - Unticking an income type sets its amounts aside. Ticking it again brings them back.
 - Keep your statements. The ITR itself takes no attachments.
-- Back up from **My returns → Encrypted backup**, and keep the copy on another drive.
+- Back up from **My returns → Encrypted backup**, and keep the copy on another drive. This matters most online, where clearing your browsing data deletes your returns.
+- To move a return to another device or version, download a backup, then choose **restore an encrypted backup** when you create a vault there.

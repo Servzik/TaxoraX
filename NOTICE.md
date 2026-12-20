@@ -17,7 +17,7 @@ Groww, Zerodha, INDmoney, Upstox, Angel One, Lemonn, CoinSwitch, CoinDCX, WazirX
 
 ## Libraries
 
-Setup installs these from PyPI. They are not bundled in this repository.
+Desktop setup installs these from PyPI. They are not bundled in this repository. The online version serves most of them, with their license files, alongside [Pyodide](https://github.com/pyodide/pyodide) (MPL-2.0), which runs Python in the browser. Exact files and sources are listed in [web/runtime.lock.json](web/runtime.lock.json).
 
 | Library | License |
 |---|---|
