@@ -1,0 +1,42 @@
+name: Release
+
+# Pushing a tag such as v1.0.0 tests that version and publishes it with its changelog section.
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Build the download and notes
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          grep -q "^version = \"$VERSION\"$" pyproject.toml || { echo "pyproject.toml does not say $VERSION"; exit 1; }
+          git archive --format=zip --prefix="TaxoraX-$VERSION/" -o "TaxoraX-$VERSION.zip" HEAD
+          sha256sum "TaxoraX-$VERSION.zip" > "TaxoraX-$VERSION.zip.sha256"
+          awk -v v="## $VERSION" 'index($0, v) == 1 {on=1; next} /^## / {on=0} on' CHANGELOG.md > notes.md
+          test -s notes.md || { echo "No changelog section for $VERSION"; exit 1; }
+          cat >> notes.md <<EOF
+
+          ---
+          **To install on Windows:** get [Python 3.12 or newer](https://www.python.org/downloads/), download \`TaxoraX-$VERSION.zip\` below, unzip it, and double-click \`Start TaxoraX.cmd\`.
+
+          TaxoraX is a free helper, not a tax adviser. Check its figures against the portal before you file.
+          EOF
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" "TaxoraX-$VERSION.zip" "TaxoraX-$VERSION.zip.sha256" --title "TaxoraX $VERSION" --notes-file notes.md --verify-tag
