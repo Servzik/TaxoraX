@@ -1,0 +1,26 @@
+{
+ "source": "Income Tax Department e-filing portal, Income & Tax Calculator (eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calculator), checked 2026-12-07 with synthetic amounts",
+ "act": "Income Tax Act 1961",
+ "year": "AY 2026-27",
+ "cases": [
+  {
+   "id": "advance_12_1L_filed_6_dec_2026",
+   "calculator": "advance",
+   "taxable": "1210000",
+   "age": "under60",
+   "filing_date": "2026-12-06",
+   "new": "10400",
+   "detail": {
+    "normal_tax": "61500",
+    "rebate": "51500",
+    "cess": "400",
+    "interest_234a": "520",
+    "interest_234b": "936",
+    "interest_234c": "521",
+    "fees": "5000",
+    "balance": "17380"
+   }
+  }
+ ],
+ "due_date_shown": "31-Jul-2026 u/s 139(1)"
+}

@@ -1,0 +1,146 @@
+{
+ "review_status": "Manual arithmetic documented by the implementing agent. Not independently calculator- or CA-verified.",
+ "cases": [
+  {
+   "id": "salary_12_lakh",
+   "values": {
+    "salary": "1200000"
+   },
+   "new_tax": "0",
+   "old_tax": "163800",
+   "working": "New: 11.25L taxable, full normal-tax rebate. Old: 11.5L taxable; (12500+100000+45000)*1.04."
+  },
+  {
+   "id": "salary_zero_point",
+   "values": {
+    "salary": "1275000"
+   },
+   "new_tax": "0",
+   "old_tax": "187200",
+   "working": "New: 12L taxable, 60000 rebate. Old: 12.25L taxable; (112500+67500)*1.04."
+  },
+  {
+   "id": "rebate_marginal_edge",
+   "values": {
+    "other_income": "1210000"
+   },
+   "new_tax": "10400",
+   "old_tax": "182520",
+   "working": "New normal tax 61500, excess income 10000, relief 51500, cess 400. Old: (112500+63000)*1.04."
+  },
+  {
+   "id": "senior_old",
+   "profile": {
+    "age": "senior"
+   },
+   "values": {
+    "other_income": "900000"
+   },
+   "new_tax": "0",
+   "old_tax": "93600",
+   "working": "Old: 200000*5%+400000*20%=90000; cess=3600."
+  },
+  {
+   "id": "super_senior",
+   "profile": {
+    "age": "super_senior"
+   },
+   "values": {
+    "other_income": "900000"
+   },
+   "new_tax": "0",
+   "old_tax": "83200",
+   "working": "Old: 400000*20%=80000; cess=3200."
+  },
+  {
+   "id": "surcharge_50_lakh_edge",
+   "values": {
+    "other_income": "5010000"
+   },
+   "new_tax": "1133600",
+   "old_tax": "1375400",
+   "working": "Tax+surcharge after relief: new 1080000+10000, old 1312500+10000. Multiply each by 1.04."
+  },
+  {
+   "id": "surcharge_1_crore_edge",
+   "values": {
+    "other_income": "10010000"
+   },
+   "new_tax": "2961920",
+   "old_tax": "3227900",
+   "working": "At 1Cr: new base2580000, old2812500, previous surcharge10%. Add10000 then cess4%."
+  },
+  {
+   "id": "special_income_rebate_exclusion",
+   "values": {
+    "salary": "975000",
+    "stcg_111a": "100000",
+    "ltcg_112a": "200000"
+   },
+   "new_tax": "30550",
+   "old_tax": "131950",
+   "working": "New ordinary900000:30000 tax erased by rebate. 111A20000 +112A9375 =>29375*1.04. Old salary925000:97500 +29375 =>126875*1.04=131950."
+  },
+  {
+   "id": "foreign_shares_long_term",
+   "values": {
+    "foreign_ltcg": "1000000"
+   },
+   "new_tax": "78000",
+   "old_tax": "97500",
+   "working": "Resident unused basic exemption: new4L, old2.5L. Remaining gain6L or7.5L *12.5% *1.04. New rebate unavailable on special tax."
+  },
+  {
+   "id": "freelance_actual",
+   "profile": {
+    "business_mode": "actual"
+   },
+   "values": {
+    "freelance_receipts": "2400000",
+    "freelance_expenses": "400000"
+   },
+   "new_tax": "208000",
+   "old_tax": "429000",
+   "working": "Profit20L. New normal tax200000; old112500+300000=412500. Cess4%."
+  },
+  {
+   "id": "freelance_44ada",
+   "profile": {
+    "business_mode": "44ada",
+    "eligible_profession_confirmed": true
+   },
+   "values": {
+    "freelance_receipts": "2400000"
+   },
+   "new_tax": "0",
+   "old_tax": "179400",
+   "working": "Presumptive profit12L. New60000 rebate; old172500*1.04."
+  },
+  {
+   "id": "itr3_profession_losses_crypto",
+   "source": "Synthetic. Same mix of income as a real ITR-3 that was checked privately against its 143(1) intimation.",
+   "profile": {
+    "business_mode": "44ada",
+    "eligible_profession_confirmed": true
+   },
+   "values": {
+    "freelance_receipts": "1600000",
+    "intraday_profit": "500",
+    "savings_interest": "4000",
+    "dividends": "6000",
+    "foreign_dividends": "3000",
+    "stcg_111a": "-9000",
+    "stcg_other": "500",
+    "foreign_stcg": "2500",
+    "foreign_ltcg": "1000",
+    "ltcg_112a": "-12000",
+    "vda_profit": "3000"
+   },
+   "total_income": "816500",
+   "new_tax": "936",
+   "short_loss": "6000",
+   "long_loss": "11000",
+   "working": "44ADA 8,00,000 + intraday 500 + interest and dividends 13,000 = 8,13,500 at slab rates: 20,000 + 10% of 13,500 = 21,350, fully rebated u/s 87A. VDA 3,000 x 30% = 900; cess 36; tax 936. Losses carried forward: ST 9,000 - 500 - 2,500 = 6,000; LT 12,000 - 1,000 = 11,000."
+  }
+ ]
+}

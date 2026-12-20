@@ -1,0 +1,84 @@
+{
+  "effective_from": "2026-04-01",
+  "effective_to": "2027-03-31",
+  "source_url": [
+    "https://www.incometaxindia.gov.in/w/capital-gain",
+    "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+    "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq"
+  ],
+  "status": "unverified",
+  "rules": {
+    "stcg_111a_rate": {
+      "value": "0.20",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "111A",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "ltcg_rate": {
+      "value": "0.125",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "112 / 112A",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "ltcg_112a_exemption": {
+      "value": "125000",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "112A",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "listed_months": {
+      "value": "12",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "2(42A)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "foreign_shares_months": {
+      "value": "24",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "2(42A)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval. Shares not listed on a recognised Indian exchange."
+    },
+    "grandfather_date": {
+      "value": "2018-01-31",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "55(2)(ac)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "vda_rate": {
+      "value": "0.30",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "115BBH",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "winnings_rate": {
+      "value": "0.30",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "115BB",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "capital_loss_years": {
+      "value": "8",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+      "status": "unverified",
+      "legal_1961": "74",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    }
+  }
+}

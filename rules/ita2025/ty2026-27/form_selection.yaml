@@ -1,0 +1,43 @@
+{
+  "effective_from": "2026-04-01",
+  "effective_to": "2027-03-31",
+  "source_url": [
+    "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ?mobile-app=1",
+    "https://www.incometaxindia.gov.in/w/8schedule_al"
+  ],
+  "status": "unverified",
+  "rules": {
+    "itr1_income_limit": {
+      "value": "5000000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ?mobile-app=1",
+      "status": "unverified",
+      "legal_1961": "Rule 12, ITR-1",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "itr1_house_limit": {
+      "value": "2",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ?mobile-app=1",
+      "status": "unverified",
+      "legal_1961": "Rule 12, ITR-1",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "itr1_ltcg_limit": {
+      "value": "125000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ?mobile-app=1",
+      "status": "unverified",
+      "legal_1961": "Rule 12, ITR-1",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "al_income_limit": {
+      "value": "10000000",
+      "source_url": "https://www.incometaxindia.gov.in/w/8schedule_al",
+      "status": "unverified",
+      "legal_1961": "ITR-2 / ITR-3 instructions, Schedule AL",
+      "legal_2025": "Return form instructions: UNVERIFIED for the new Act",
+      "note": "Schedule AL (assets and liabilities at cost on the last day of the year) is required when total income exceeds ₹1 crore (raised from ₹50 lakh for AY 2026-27). NR and RNOR report only assets in India."
+    }
+  }
+}

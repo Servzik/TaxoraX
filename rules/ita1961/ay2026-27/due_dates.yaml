@@ -1,0 +1,84 @@
+{
+  "effective_from": "2025-04-01",
+  "effective_to": "2026-03-31",
+  "source_url": [
+    "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+    "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+    "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns"
+  ],
+  "status": "verified",
+  "rules": {
+    "nonbusiness_due": {
+      "value": "2026-07-31",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "verified",
+      "legal_1961": "139(1)",
+      "legal_2025": "263(1)",
+      "note": ""
+    },
+    "business_due": {
+      "value": "2026-08-31",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "verified",
+      "legal_1961": "139(1)",
+      "legal_2025": "263(1)",
+      "note": ""
+    },
+    "audit_due": {
+      "value": "2026-10-31",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "verified",
+      "legal_1961": "139(1)",
+      "legal_2025": "263(1)",
+      "note": ""
+    },
+    "belated_end": {
+      "value": "2026-12-31",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+      "status": "verified",
+      "legal_1961": "139(4)",
+      "legal_2025": "263(4)",
+      "note": ""
+    },
+    "revised_end": {
+      "value": "2027-03-31",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "verified",
+      "legal_1961": "139(5)",
+      "legal_2025": "263(5)",
+      "note": ""
+    },
+    "revised_fee_after": {
+      "value": "2026-12-31",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "verified",
+      "legal_1961": "234-I",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "assessment_start": {
+      "value": "2026-04-01",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+      "status": "verified",
+      "legal_1961": "3 / 139",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "fa_calendar_year": {
+      "value": "2025",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+      "status": "verified",
+      "legal_1961": "Schedule FA",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Verify the relevant ITR-3 schedule and calendar-year instructions before filing. Reviewed 2026-12-06 by Servzik: CPC 143(1) intimation for filed AY 2026-27 ITR-3 and 12 results from the Income Tax Department's online Income & Tax Calculator, all matching exactly (docs/VERIFICATION.md). ITR-U tiers not independently tested."
+    },
+    "updated_148_extra": {
+      "value": "0.10",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-140b-5",
+      "status": "verified",
+      "legal_1961": "140B(3A)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "A further 10% of the tax and interest payable when the updated return is filed in pursuance of a section 148 notice (Finance Act 2026). Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    }
+  }
+}

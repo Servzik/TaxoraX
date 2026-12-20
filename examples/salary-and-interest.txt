@@ -1,0 +1,7 @@
+ILLUSTRATIVE LABELLED TEXT - NOT A REAL FORM 16
+Gross salary: INR 1200000
+Interest on deposits: INR 18000
+Total TDS: INR 25000
+
+Only the three labelled lines above are supported by the deterministic text adapter.
+TDS is staged as a comparison observation to avoid automatically claiming it twice.

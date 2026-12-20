@@ -1,0 +1,173 @@
+{
+  "effective_from": "2025-04-01",
+  "effective_to": "2026-03-31",
+  "source_url": [
+    "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-4-sugam-online",
+    "https://www.incometaxindia.gov.in/w/small-businessmen-benefits-allowable",
+    "https://www.incometaxindia.gov.in/w/section-44ab",
+    "https://www.incometaxindia.gov.in/w/section-44ae"
+  ],
+  "status": "verified",
+  "rules": {
+    "ada_profit_rate": {
+      "value": "0.50",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-4-sugam-online",
+      "status": "verified",
+      "legal_1961": "44ADA",
+      "legal_2025": "58(2), Table 3",
+      "note": ""
+    },
+    "ada_base_limit": {
+      "value": "5000000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-4-sugam-online",
+      "status": "verified",
+      "legal_1961": "44ADA",
+      "legal_2025": "58(2), Table 3",
+      "note": ""
+    },
+    "ada_digital_limit": {
+      "value": "7500000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-4-sugam-online",
+      "status": "verified",
+      "legal_1961": "44ADA",
+      "legal_2025": "58(2), Table 3",
+      "note": ""
+    },
+    "ada_cash_limit": {
+      "value": "0.05",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-4-sugam-online",
+      "status": "verified",
+      "legal_1961": "44ADA",
+      "legal_2025": "58(2), Table 3",
+      "note": ""
+    },
+    "ad_digital_rate": {
+      "value": "0.06",
+      "source_url": "https://www.incometaxindia.gov.in/w/small-businessmen-benefits-allowable",
+      "status": "verified",
+      "legal_1961": "44AD(1) proviso",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Turnover received by account-payee cheque / draft / bank transfer / UPI by the return due date. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026; checks prepared by Claude): 44AD rates and limits (6% digital / 8% cash; Rs 2 crore, or Rs 3 crore with cash at most 5%) checked against incometaxindia.gov.in 'small businessmen benefits allowable' and caclubindia AY 2026-27 limits; loss carry-forward 8 years (s.72) and 4 years speculative (s.73). Hand-worked cases in tests/test_filers.py."
+    },
+    "ad_cash_rate": {
+      "value": "0.08",
+      "source_url": "https://www.incometaxindia.gov.in/w/small-businessmen-benefits-allowable",
+      "status": "verified",
+      "legal_1961": "44AD(1)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Turnover received in cash (or non-account-payee instruments). Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026; checks prepared by Claude): 44AD rates and limits (6% digital / 8% cash; Rs 2 crore, or Rs 3 crore with cash at most 5%) checked against incometaxindia.gov.in 'small businessmen benefits allowable' and caclubindia AY 2026-27 limits; loss carry-forward 8 years (s.72) and 4 years speculative (s.73). Hand-worked cases in tests/test_filers.py."
+    },
+    "ad_base_limit": {
+      "value": "20000000",
+      "source_url": "https://www.incometaxindia.gov.in/w/small-businessmen-benefits-allowable",
+      "status": "verified",
+      "legal_1961": "44AD / 44AB",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Turnover limit for the presumptive scheme. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026; checks prepared by Claude): 44AD rates and limits (6% digital / 8% cash; Rs 2 crore, or Rs 3 crore with cash at most 5%) checked against incometaxindia.gov.in 'small businessmen benefits allowable' and caclubindia AY 2026-27 limits; loss carry-forward 8 years (s.72) and 4 years speculative (s.73). Hand-worked cases in tests/test_filers.py."
+    },
+    "ad_digital_limit": {
+      "value": "30000000",
+      "source_url": "https://www.incometaxindia.gov.in/w/small-businessmen-benefits-allowable",
+      "status": "verified",
+      "legal_1961": "44AD / 44AB",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Higher limit when cash receipts are 5% or less of total receipts. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026; checks prepared by Claude): 44AD rates and limits (6% digital / 8% cash; Rs 2 crore, or Rs 3 crore with cash at most 5%) checked against incometaxindia.gov.in 'small businessmen benefits allowable' and caclubindia AY 2026-27 limits; loss carry-forward 8 years (s.72) and 4 years speculative (s.73). Hand-worked cases in tests/test_filers.py."
+    },
+    "ad_cash_limit": {
+      "value": "0.05",
+      "source_url": "https://www.incometaxindia.gov.in/w/small-businessmen-benefits-allowable",
+      "status": "verified",
+      "legal_1961": "44AD / 44AB",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Cash share of receipts that keeps the ₹3 crore limit. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026; checks prepared by Claude): 44AD rates and limits (6% digital / 8% cash; Rs 2 crore, or Rs 3 crore with cash at most 5%) checked against incometaxindia.gov.in 'small businessmen benefits allowable' and caclubindia AY 2026-27 limits; loss carry-forward 8 years (s.72) and 4 years speculative (s.73). Hand-worked cases in tests/test_filers.py."
+    },
+    "business_loss_years": {
+      "value": "8",
+      "source_url": "https://www.incometaxindia.gov.in/w/small-businessmen-benefits-allowable",
+      "status": "verified",
+      "legal_1961": "72",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Non-speculative business loss carries forward 8 years, against business income only, if the return is filed by the due date. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026; checks prepared by Claude): 44AD rates and limits (6% digital / 8% cash; Rs 2 crore, or Rs 3 crore with cash at most 5%) checked against incometaxindia.gov.in 'small businessmen benefits allowable' and caclubindia AY 2026-27 limits; loss carry-forward 8 years (s.72) and 4 years speculative (s.73). Hand-worked cases in tests/test_filers.py."
+    },
+    "speculative_loss_years": {
+      "value": "4",
+      "source_url": "https://www.incometaxindia.gov.in/w/small-businessmen-benefits-allowable",
+      "status": "verified",
+      "legal_1961": "73",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Speculative (intraday) loss carries forward 4 years, against speculative income only. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026; checks prepared by Claude): 44AD rates and limits (6% digital / 8% cash; Rs 2 crore, or Rs 3 crore with cash at most 5%) checked against incometaxindia.gov.in 'small businessmen benefits allowable' and caclubindia AY 2026-27 limits; loss carry-forward 8 years (s.72) and 4 years speculative (s.73). Hand-worked cases in tests/test_filers.py."
+    },
+    "audit_business_limit": {
+      "value": "10000000",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-44ab",
+      "status": "verified",
+      "legal_1961": "44AB(a)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Business turnover above which accounts must be audited. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    },
+    "audit_business_digital_limit": {
+      "value": "100000000",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-44ab",
+      "status": "verified",
+      "legal_1961": "44AB(a) proviso",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Higher limit when cash receipts and cash payments are each 5% or less. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    },
+    "audit_profession_limit": {
+      "value": "5000000",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-44ab",
+      "status": "verified",
+      "legal_1961": "44AB(b)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Professional gross receipts above which accounts must be audited (actual method). Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    },
+    "books_income_limit": {
+      "value": "250000",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-44ab",
+      "status": "verified",
+      "legal_1961": "44AA(2) / Rule 6F",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Business income above which an individual must keep books of account. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    },
+    "books_turnover_limit": {
+      "value": "2500000",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-44ab",
+      "status": "verified",
+      "legal_1961": "44AA(2)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Business turnover above which an individual must keep books of account. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    },
+    "ae_heavy_rate": {
+      "value": "1000",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-44ae",
+      "status": "verified",
+      "legal_1961": "44AE(2)(i)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Heavy goods vehicle (gross vehicle weight above 12,000 kg): ₹1,000 per ton of gross vehicle weight for every month or part of a month owned. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    },
+    "ae_other_rate": {
+      "value": "7500",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-44ae",
+      "status": "verified",
+      "legal_1961": "44AE(2)(ii)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Any other goods carriage: ₹7,500 for every month or part of a month owned. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    },
+    "ae_heavy_tons": {
+      "value": "12",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-44ae",
+      "status": "verified",
+      "legal_1961": "44AE Explanation",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "A heavy goods vehicle is a goods carriage whose gross vehicle weight exceeds 12,000 kg (12 tons), as in the Motor Vehicles Act, 1988. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    },
+    "ae_max_vehicles": {
+      "value": "10",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-44ae",
+      "status": "verified",
+      "legal_1961": "44AE(1)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "The scheme applies only to an owner of not more than ten goods carriages at any time during the year. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    }
+  }
+}

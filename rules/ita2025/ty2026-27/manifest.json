@@ -1,0 +1,156 @@
+{
+  "id": "ty2026-27",
+  "family": "ita2025",
+  "income_start": "2026-04-01",
+  "income_end": "2027-03-31",
+  "status": "unverified",
+  "version": "0.1.0",
+  "last_source_review": "2026-09-23",
+  "last_verified": null,
+  "approval_required": true,
+  "label": "Tax Year 2026\u201327 \u00b7 planner",
+  "source_count": 19,
+  "sources": [
+    {
+      "id": "finance2026",
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "act2025",
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "rules2026",
+      "url": "https://www.incometaxindia.gov.in/documents/20117/13428530/notification-22-2026%2B1.pdf/4fb75298-2d6d-e61d-bf57-1a7195245db3?t=1773992643469",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "rates",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "retrieved": "2026-09-23",
+      "sha256": "180c903d7ce029ccdd41fc3bc79c64b7ef92f3404f3bf574ed8eb83535301149",
+      "bytes": 213484,
+      "retrieval": "downloaded"
+    },
+    {
+      "id": "deductions",
+      "url": "https://www.incometaxindia.gov.in/w/deductions",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "salary",
+      "url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "capital",
+      "url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "returns",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+      "retrieved": "2026-09-23",
+      "sha256": "dedb8479cbc5cf226b7dcc274d8af156eeb862f04f4173ea892a041de1f512f7",
+      "bytes": 136766,
+      "retrieval": "downloaded"
+    },
+    {
+      "id": "payments",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tax-payments",
+      "retrieved": "2026-09-23",
+      "sha256": "fd7c6402e102c794f19b35e3ae75b0575afe162595b8f1afe18f972c1a2b2876",
+      "bytes": 143917,
+      "retrieval": "downloaded"
+    },
+    {
+      "id": "itr1",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ?mobile-app=1",
+      "retrieved": "2026-09-23",
+      "sha256": "7b1b90cf7a78a4ce99a0c2c876327e9e9a526ecf96615c98dce9f3884822c4e9",
+      "bytes": 76899,
+      "retrieval": "downloaded"
+    },
+    {
+      "id": "itr4",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-4-sugam-online",
+      "retrieved": "2026-09-23",
+      "sha256": "70da6a97db4d2f00c2b1ca3231b40e1e6876a819a430ad7c6b4266812f4fcb29",
+      "bytes": 162399,
+      "retrieval": "downloaded"
+    },
+    {
+      "id": "downloads",
+      "url": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+      "retrieved": "2026-09-23",
+      "sha256": "308cb144f3a563172bf6a09dc56c4acfe3570b2a25c3221469c688dd2a6c2a89",
+      "bytes": 154095,
+      "retrieval": "downloaded"
+    },
+    {
+      "id": "ftc",
+      "url": "https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Rule-128_2026-01-13_11-37-01_1c629b_en.pdf/145a3343-3b83-7223-7064-8fd9194f161c?download=true&t=1775731788761&version=6.0",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "foreign",
+      "url": "https://incometaxindia.gov.in/Booklets%20%20Pamphlets/16-Taxtreatment-offoreign-income-of-resident-CRC-1.pdf",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "interest",
+      "url": "https://incometaxindia.gov.in/Booklets%20%20Pamphlets/12-interest-payable-receivable.pdf",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "round_interest",
+      "url": "https://wmstatic-prd.incometaxindia.gov.in/web/guest/w/rule-119a",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "round_income",
+      "url": "https://www.incometaxindia.gov.in/w/section-288a-14",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "round_tax",
+      "url": "https://www.incometaxindia.gov.in/w/section-288b-16",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    },
+    {
+      "id": "instalments",
+      "url": "https://www.incometaxindia.gov.in/w/when-interest-under-section-234c-shall-be-levied-",
+      "retrieved": "2026-09-23",
+      "sha256": null,
+      "retrieval": "failed: HTTPError"
+    }
+  ],
+  "mapping_status": "PROVISIONAL",
+  "scope": "See docs/VERIFICATION.md; source-reviewed rules are not a filing certification."
+}

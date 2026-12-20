@@ -1,0 +1,64 @@
+{
+  "effective_from": "2026-04-01",
+  "effective_to": "2027-03-31",
+  "source_url": [
+    "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1"
+  ],
+  "status": "unverified",
+  "rules": {
+    "surcharge_old": {
+      "value": [
+        [
+          "5000000",
+          "0.10"
+        ],
+        [
+          "10000000",
+          "0.15"
+        ],
+        [
+          "20000000",
+          "0.25"
+        ],
+        [
+          "50000000",
+          "0.37"
+        ]
+      ],
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "Finance Act 2026, First Schedule",
+      "legal_2025": "Finance Act 2026, First Schedule",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "surcharge_new": {
+      "value": [
+        [
+          "5000000",
+          "0.10"
+        ],
+        [
+          "10000000",
+          "0.15"
+        ],
+        [
+          "20000000",
+          "0.25"
+        ]
+      ],
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "Finance Act 2026, First Schedule",
+      "legal_2025": "Finance Act 2026, First Schedule",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "surcharge_special_cap": {
+      "value": "0.15",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "Finance Act 2026, First Schedule",
+      "legal_2025": "Finance Act 2026, First Schedule",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    }
+  }
+}

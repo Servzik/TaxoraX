@@ -1,0 +1,201 @@
+{
+  "effective_from": "2025-04-01",
+  "effective_to": "2026-03-31",
+  "source_url": [
+    "https://www.incometaxindia.gov.in/en/income-from-salary",
+    "https://www.incometaxindia.gov.in/w/deductions",
+    "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1"
+  ],
+  "status": "verified",
+  "rules": {
+    "standard_new": {
+      "value": "75000",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "verified",
+      "legal_1961": "16(ia)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "standard_old": {
+      "value": "50000",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "verified",
+      "legal_1961": "16(ia)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "80c_limit": {
+      "value": "150000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "verified",
+      "legal_1961": "80C / 80CCE",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "80ccd1b_limit": {
+      "value": "50000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "verified",
+      "legal_1961": "80CCD(1B)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "nps_new_rate": {
+      "value": "0.14",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "verified",
+      "legal_1961": "80CCD(2)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "nps_old_private_rate": {
+      "value": "0.10",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "verified",
+      "legal_1961": "80CCD(2)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "nps_old_gov_rate": {
+      "value": "0.14",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "verified",
+      "legal_1961": "80CCD(2)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "80d_self_under60": {
+      "value": "25000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "verified",
+      "legal_1961": "80D",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "80d_self_senior": {
+      "value": "50000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "verified",
+      "legal_1961": "80D",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "80d_parents_max": {
+      "value": "50000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "verified",
+      "legal_1961": "80D",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Input is reviewed allowable deduction, with parent-age and payment sub-limits checked externally."
+    },
+    "80tta_limit": {
+      "value": "10000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "verified",
+      "legal_1961": "80TTA",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "80ttb_limit": {
+      "value": "50000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "verified",
+      "legal_1961": "80TTB",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "family_fraction": {
+      "value": "3",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "verified",
+      "legal_1961": "57(iia)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Divisor: deduction is one-third of family pension, capped."
+    },
+    "family_new_limit": {
+      "value": "25000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "verified",
+      "legal_1961": "57(iia)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "family_old_limit": {
+      "value": "15000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "verified",
+      "legal_1961": "57(iia)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "hra_metro_rate": {
+      "value": "0.50",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "verified",
+      "legal_1961": "10(13A), Rule 2A",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "hra_other_rate": {
+      "value": "0.40",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "verified",
+      "legal_1961": "10(13A), Rule 2A",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "hra_rent_salary": {
+      "value": "0.10",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "verified",
+      "legal_1961": "10(13A), Rule 2A",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "hra_metros": {
+      "value": [
+        "Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Chennai"
+      ],
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "verified",
+      "legal_1961": "10(13A), Rule 2A",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "hp_standard_rate": {
+      "value": "0.30",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "verified",
+      "legal_1961": "24(a)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "hp_self_cap": {
+      "value": "200000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "verified",
+      "legal_1961": "24(b)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "hp_self_lower_cap": {
+      "value": "30000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "verified",
+      "legal_1961": "24(b)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "hp_setoff_cap": {
+      "value": "200000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "verified",
+      "legal_1961": "71(3A)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    }
+  }
+}

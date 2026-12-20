@@ -1,0 +1,84 @@
+{
+  "effective_from": "2026-04-01",
+  "effective_to": "2027-03-31",
+  "source_url": [
+    "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+    "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+    "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns"
+  ],
+  "status": "unverified",
+  "rules": {
+    "nonbusiness_due": {
+      "value": "2027-07-31",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "139(1)",
+      "legal_2025": "263(1)",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "business_due": {
+      "value": "2027-08-31",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "139(1)",
+      "legal_2025": "263(1)",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "audit_due": {
+      "value": "2027-10-31",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "139(1)",
+      "legal_2025": "263(1)",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "belated_end": {
+      "value": "2027-12-31",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+      "status": "unverified",
+      "legal_1961": "139(4)",
+      "legal_2025": "263(4)",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "revised_end": {
+      "value": "2028-03-31",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "139(5)",
+      "legal_2025": "263(5)",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "revised_fee_after": {
+      "value": "2027-12-31",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "234-I",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "assessment_start": {
+      "value": "2027-04-01",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+      "status": "unverified",
+      "legal_1961": "3 / 139",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "fa_calendar_year": {
+      "value": "2026",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+      "status": "unverified",
+      "legal_1961": "Schedule FA",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval. Verify the relevant ITR-3 schedule and calendar-year instructions before filing."
+    },
+    "updated_148_extra": {
+      "value": "0.10",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-140b-5",
+      "status": "unverified",
+      "legal_1961": "140B(3A)",
+      "legal_2025": "UNVERIFIED crosswalk (updated return under the 2025 Act)",
+      "note": "A further 10% of the tax and interest payable when the updated return is filed in pursuance of a section 148 notice (Finance Act 2026)."
+    }
+  }
+}

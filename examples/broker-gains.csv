@@ -1,0 +1,5 @@
+category,amount,label,date,role,country,currency
+stcg_111a,90000,Synthetic eligible Indian equity short-term gain before tax,,input,IN,INR
+ltcg_112a,180000,Synthetic eligible Indian equity long-term gain before annual exemption,,input,IN,INR
+foreign_stcg,20000,Synthetic US share short-term gain already reviewed in INR,,input,US,INR
+foreign_ltcg,260000,Synthetic US share long-term gain already reviewed in INR,,input,US,INR

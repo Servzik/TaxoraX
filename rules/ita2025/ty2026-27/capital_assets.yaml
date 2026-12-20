@@ -1,0 +1,118 @@
+{
+  "effective_from": "2026-04-01",
+  "effective_to": "2027-03-31",
+  "source_url": [
+    "https://www.incometaxindia.gov.in/w/capital-gain",
+    "https://www.incometaxindia.gov.in/w/cost-inflation-index"
+  ],
+  "status": "unverified",
+  "rules": {
+    "unlisted_months": {
+      "value": "24",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "2(42A)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Long-term after more than 24 months for assets other than listed securities and equity-fund units (transfers from 23 July 2024)."
+    },
+    "specified_fund_date": {
+      "value": "2023-04-01",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "50AA",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Units of a fund investing over 65% in debt / money-market instruments, bought on or after this date, are always short-term."
+    },
+    "indexation_cutoff": {
+      "value": "2024-07-23",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "112(1) proviso",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Land or building bought before this date by a resident individual / HUF: tax is the lower of 12.5% without indexation and 20% with indexation."
+    },
+    "indexed_ltcg_rate": {
+      "value": "0.20",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "112(1) proviso",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "cii_base_date": {
+      "value": "2001-04-01",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "48 / 55(2)(b)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Assets bought before this date may use their fair market value on it as cost; indexation starts from FY 2001-02."
+    },
+    "cii": {
+      "value": {
+        "2001": 100,
+        "2002": 105,
+        "2003": 109,
+        "2004": 113,
+        "2005": 117,
+        "2006": 122,
+        "2007": 129,
+        "2008": 137,
+        "2009": 148,
+        "2010": 167,
+        "2011": 184,
+        "2012": 200,
+        "2013": 220,
+        "2014": 240,
+        "2015": 254,
+        "2016": 264,
+        "2017": 272,
+        "2018": 280,
+        "2019": 289,
+        "2020": 301,
+        "2021": 317,
+        "2022": 331,
+        "2023": 348,
+        "2024": 363,
+        "2025": 376,
+        "2026": 384
+      },
+      "source_url": "https://www.incometaxindia.gov.in/w/cost-inflation-index",
+      "status": "unverified",
+      "legal_1961": "48 Explanation (v)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Financial-year start → index (2001 = FY 2001-02). FY 2026-27 = 384 (Notification 85/2026, 15 Jul 2026)."
+    },
+    "stamp_value_tolerance": {
+      "value": "0.10",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "50C",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Stamp-duty value replaces the sale price only when it is more than 110% of it."
+    },
+    "s54_cap": {
+      "value": "100000000",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "54 / 54F",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Cost of the new house counted for the exemption is capped at ₹10 crore."
+    },
+    "s54ec_cap": {
+      "value": "5000000",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "54EC",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "At most ₹50 lakh of specified bonds in a financial year."
+    },
+    "s54ec_months": {
+      "value": "6",
+      "source_url": "https://www.incometaxindia.gov.in/w/capital-gain",
+      "status": "unverified",
+      "legal_1961": "54EC",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "Bonds must be bought within 6 months of the sale."
+    }
+  }
+}

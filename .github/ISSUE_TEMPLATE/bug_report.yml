@@ -1,0 +1,43 @@
+name: Something is wrong
+description: A wrong figure, an error, or something confusing
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Please do not post real tax details or documents.** Remove your PAN, Aadhaar, account numbers and name. Made-up figures that show the same problem are perfect.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      description: Which screen or question, and what you entered (made-up figures).
+    validations:
+      required: true
+  - type: dropdown
+    id: year
+    attributes:
+      label: Which year?
+      options:
+        - FY 2025-26 (AY 2026-27)
+        - Tax year 2026-27
+        - Not about a year
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source for the correct tax rule (if you have one)
+      placeholder: A link to incometax.gov.in or incometaxindia.gov.in
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This report has no real PAN, Aadhaar, account number, name or tax document.
+          required: true

@@ -1,0 +1,31 @@
+{
+  "status": "selected paths checked against bundled schemas; semantic mapping requires portal comparison",
+  "forms": {
+    "ITR1": {
+      "salary": "ITR1_IncomeDeductions/IncomeFromSal",
+      "total_income": "ITR1_IncomeDeductions/TotalIncome",
+      "rebate": "ITR1_TaxComputation/Rebate87A",
+      "cess": "ITR1_TaxComputation/EducationCess",
+      "annual_tax": "ITR1_TaxComputation/GrossTaxLiability",
+      "payments": "TaxPaid/TaxesPaid/TotalTaxesPaid",
+      "interest_234a": "ITR1_TaxComputation/IntrstPay/IntrstPayUs234A",
+      "interest_234b": "ITR1_TaxComputation/IntrstPay/IntrstPayUs234B",
+      "interest_234c": "ITR1_TaxComputation/IntrstPay/IntrstPayUs234C"
+    },
+    "ITR3": {
+      "salary": "PartB-TI/Salaries",
+      "business": "PartB-TI/ProfBusGain/TotProfBusGain",
+      "total_income": "PartB-TI/TotalIncome",
+      "normal_tax": "PartB_TTI/ComputationOfTaxLiability/TaxPayableOnTI/TaxAtNormalRatesOnAggrInc",
+      "special_tax": "PartB_TTI/ComputationOfTaxLiability/TaxPayableOnTI/TaxAtSpecialRates",
+      "rebate": "PartB_TTI/ComputationOfTaxLiability/TaxPayableOnTI/Rebate87A",
+      "surcharge": "PartB_TTI/ComputationOfTaxLiability/TaxPayableOnTI/TotalSurcharge",
+      "cess": "PartB_TTI/ComputationOfTaxLiability/TaxPayableOnTI/EducationCess",
+      "annual_tax": "PartB_TTI/ComputationOfTaxLiability/TaxPayableOnTI/GrossTaxLiability",
+      "payments": "PartB_TTI/TaxPaid/TaxesPaid/TotalTaxesPaid",
+      "interest_234a": "PartB_TTI/ComputationOfTaxLiability/IntrstPay/IntrstPayUs234A",
+      "interest_234b": "PartB_TTI/ComputationOfTaxLiability/IntrstPay/IntrstPayUs234B",
+      "interest_234c": "PartB_TTI/ComputationOfTaxLiability/IntrstPay/IntrstPayUs234C"
+    }
+  }
+}

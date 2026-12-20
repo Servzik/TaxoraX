@@ -1,0 +1,15 @@
+{
+  "_notice": "SYNTHETIC PARTIAL FIXTURE. Not a valid complete return and not for portal upload.",
+  "ITR": {"ITR3": {
+    "Form_ITR3": {"AssessmentYear": "2026", "FormName": "ITR-3"},
+    "PartB-TI": {"Salaries": 0, "ProfBusGain": {"TotProfBusGain": 700000}, "TotalIncome": 700000},
+    "PartB_TTI": {
+      "ComputationOfTaxLiability": {
+        "TaxPayableOnTI": {"TaxAtNormalRatesOnAggrInc": 15000, "TaxAtSpecialRates": 0, "Rebate87A": 15000, "TotalSurcharge": 0, "EducationCess": 0, "GrossTaxLiability": 0},
+        "IntrstPay": {"IntrstPayUs234A": 0, "IntrstPayUs234B": 0, "IntrstPayUs234C": 0}
+      },
+      "TaxPaid": {"TaxesPaid": {"TotalTaxesPaid": 0}, "BalTaxPayable": 0},
+      "Refund": {"RefundDue": 0}
+    }
+  }}
+}

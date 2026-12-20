@@ -1,0 +1,176 @@
+{
+  "effective_from": "2026-04-01",
+  "effective_to": "2027-03-31",
+  "source_url": [
+    "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "https://www.incometaxindia.gov.in/w/section-288a-14",
+    "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1"
+  ],
+  "status": "unverified",
+  "rules": {
+    "new_slabs": {
+      "value": [
+        [
+          "400000",
+          "0"
+        ],
+        [
+          "800000",
+          "0.05"
+        ],
+        [
+          "1200000",
+          "0.10"
+        ],
+        [
+          "1600000",
+          "0.15"
+        ],
+        [
+          "2000000",
+          "0.20"
+        ],
+        [
+          "2400000",
+          "0.25"
+        ],
+        [
+          null,
+          "0.30"
+        ]
+      ],
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "115BAC(1A)",
+      "legal_2025": "202(1)",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "old_slabs_under60": {
+      "value": [
+        [
+          "250000",
+          "0"
+        ],
+        [
+          "500000",
+          "0.05"
+        ],
+        [
+          "1000000",
+          "0.20"
+        ],
+        [
+          null,
+          "0.30"
+        ]
+      ],
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "Finance Act 2026, First Schedule",
+      "legal_2025": "Finance Act 2026, First Schedule",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "old_slabs_senior": {
+      "value": [
+        [
+          "300000",
+          "0"
+        ],
+        [
+          "500000",
+          "0.05"
+        ],
+        [
+          "1000000",
+          "0.20"
+        ],
+        [
+          null,
+          "0.30"
+        ]
+      ],
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "Finance Act 2026, First Schedule",
+      "legal_2025": "Finance Act 2026, First Schedule",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "old_slabs_super_senior": {
+      "value": [
+        [
+          "500000",
+          "0"
+        ],
+        [
+          "1000000",
+          "0.20"
+        ],
+        [
+          null,
+          "0.30"
+        ]
+      ],
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "Finance Act 2026, First Schedule",
+      "legal_2025": "Finance Act 2026, First Schedule",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "rebate_new_threshold": {
+      "value": "1200000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "87A",
+      "legal_2025": "156",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "rebate_new_cap": {
+      "value": "60000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "87A",
+      "legal_2025": "156",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "rebate_old_threshold": {
+      "value": "500000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "87A",
+      "legal_2025": "156",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "rebate_old_cap": {
+      "value": "12500",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "87A",
+      "legal_2025": "156",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "cess": {
+      "value": "0.04",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "Finance Act 2026",
+      "legal_2025": "Finance Act 2026",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "round_income": {
+      "value": "10",
+      "source_url": "https://www.incometaxindia.gov.in/w/section-288a-14",
+      "status": "unverified",
+      "legal_1961": "288A",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval. Ignore paise, then nearest ten, last digit >=5 rounds up."
+    },
+    "round_tax": {
+      "value": "10",
+      "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+      "status": "unverified",
+      "legal_1961": "288B",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval. Statutory section retrieval needs final human review; no official portal number independently cross-checked."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-06/ITR-1_2026_Main_V1.1.json",
+    "file": "ITR-1_2026_Main_V1.1.json",
+    "sha256": "6a0ef9f64065431879dcc724869d8455a640bcf11279d1818eb19f11448ce763",
+    "retrieved": "2026-09-24"
+  },
+  {
+    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/ITR%201_Schema%20change%20document_AY2026-27_V1.1.pdf",
+    "file": "ITR 1_Schema change document_AY2026-27_V1.1.pdf",
+    "sha256": "86fd1bcf287877b5a4c8ff091cc57ddcfd51d21fc41260eacec4ca070811b393",
+    "retrieved": "2026-09-24"
+  },
+  {
+    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-05/CBDT_e-Filing_ITR%201_Validation%20Rules_AY%202026-27.pdf",
+    "file": "CBDT_e-Filing_ITR 1_Validation Rules_AY 2026-27.pdf",
+    "sha256": "fd0e447af6c0a6ed43c29697722c4d469f42d5e7a0bad54e21bd4600803a100a",
+    "retrieved": "2026-09-24"
+  },
+  {
+    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/ITR-3_2026_Main_V1.1.json",
+    "file": "ITR-3_2026_Main_V1.1.json",
+    "sha256": "66f4bd705e0e0788fdacb37eb297ace56749d791b84f2f170f4da84236c25e8b",
+    "retrieved": "2026-09-24"
+  },
+  {
+    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-07/ITR%203_Schema%20change%20document_AY2026-27_V1.1_0.pdf",
+    "file": "ITR 3_Schema change document_AY2026-27_V1.1_0.pdf",
+    "sha256": "31b6d47ca5d6307a6a83cddb2247f429a9fcfb5b5059dfa2a3a2fc0aead5568b",
+    "retrieved": "2026-09-24"
+  },
+  {
+    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-06/CBDT_e-filing_ITR-3_Validation%20Rules_V1.0_AY%2026-27.pdf",
+    "file": "CBDT_e-filing_ITR-3_Validation Rules_V1.0_AY 26-27.pdf",
+    "sha256": "60334e821eef769b1af2826b7e8ca2f1aeb76b302886473ed5fec6a0b7cc9d5d",
+    "retrieved": "2026-09-24"
+  }
+]

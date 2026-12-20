@@ -1,0 +1,14 @@
+status: PROVISIONAL
+effective_from: '2025-04-01'
+effective_to: '2026-03-31'
+source_url: https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns
+forms: [ITR-1, ITR-2, ITR-3, ITR-4]
+upload_json_enabled: false
+coverage: schedule-level computation amounts only
+review_required:
+  - Official schema version and validation-rule checksum
+  - Field-level mappings and mandatory schedules for each form
+  - Full FA, FSI, TR and business balance-sheet disclosures
+  - CYLA, BFLA, CFL, Schedule AL and income timing
+implementation: api/worksheet.py
+

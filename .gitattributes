@@ -1,0 +1,15 @@
+* text=auto
+
+# Rules are approved by the hash of their exact bytes, so git must never convert their line endings.
+rules/** -text
+
+# Official references, samples and fixtures stay byte-for-byte as they are.
+itr_mapping/ay2026-27/official/** -text
+examples/** -text
+tests/fixtures/** -text
+
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+Makefile text eol=lf
+*.jpg binary
+*.png binary

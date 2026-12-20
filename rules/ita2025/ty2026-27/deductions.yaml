@@ -1,0 +1,206 @@
+{
+  "effective_from": "2026-04-01",
+  "effective_to": "2027-03-31",
+  "source_url": [
+    "https://www.incometaxindia.gov.in/en/income-from-salary",
+    "https://www.incometaxindia.gov.in/w/deductions",
+    "https://www.incometaxindia.gov.in/documents/20117/13428530/notification-22-2026%2B1.pdf/4fb75298-2d6d-e61d-bf57-1a7195245db3?t=1773992643469",
+    "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1"
+  ],
+  "status": "unverified",
+  "rules": {
+    "standard_new": {
+      "value": "75000",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "unverified",
+      "legal_1961": "16(ia)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "standard_old": {
+      "value": "50000",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "unverified",
+      "legal_1961": "16(ia)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "80c_limit": {
+      "value": "150000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "unverified",
+      "legal_1961": "80C / 80CCE",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "80ccd1b_limit": {
+      "value": "50000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "unverified",
+      "legal_1961": "80CCD(1B)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "nps_new_rate": {
+      "value": "0.14",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "unverified",
+      "legal_1961": "80CCD(2)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "nps_old_private_rate": {
+      "value": "0.10",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "unverified",
+      "legal_1961": "80CCD(2)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "nps_old_gov_rate": {
+      "value": "0.14",
+      "source_url": "https://www.incometaxindia.gov.in/en/income-from-salary",
+      "status": "unverified",
+      "legal_1961": "80CCD(2)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "80d_self_under60": {
+      "value": "25000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "unverified",
+      "legal_1961": "80D",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "80d_self_senior": {
+      "value": "50000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "unverified",
+      "legal_1961": "80D",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "80d_parents_max": {
+      "value": "50000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "unverified",
+      "legal_1961": "80D",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval. Input is reviewed allowable deduction, with parent-age and payment sub-limits checked externally."
+    },
+    "80tta_limit": {
+      "value": "10000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "unverified",
+      "legal_1961": "80TTA",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "80ttb_limit": {
+      "value": "50000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "unverified",
+      "legal_1961": "80TTB",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "family_fraction": {
+      "value": "3",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "unverified",
+      "legal_1961": "57(iia)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval. Divisor: deduction is one-third of family pension, capped."
+    },
+    "family_new_limit": {
+      "value": "25000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "unverified",
+      "legal_1961": "57(iia)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "family_old_limit": {
+      "value": "15000",
+      "source_url": "https://www.incometaxindia.gov.in/w/deductions",
+      "status": "unverified",
+      "legal_1961": "57(iia)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "hra_metro_rate": {
+      "value": "0.50",
+      "source_url": "https://www.incometaxindia.gov.in/documents/20117/13428530/notification-22-2026%2B1.pdf/4fb75298-2d6d-e61d-bf57-1a7195245db3?t=1773992643469",
+      "status": "unverified",
+      "legal_1961": "10(13A), Rule 2A",
+      "legal_2025": "Schedule III, item 11 / Rule 279",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "hra_other_rate": {
+      "value": "0.40",
+      "source_url": "https://www.incometaxindia.gov.in/documents/20117/13428530/notification-22-2026%2B1.pdf/4fb75298-2d6d-e61d-bf57-1a7195245db3?t=1773992643469",
+      "status": "unverified",
+      "legal_1961": "10(13A), Rule 2A",
+      "legal_2025": "Schedule III, item 11 / Rule 279",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "hra_rent_salary": {
+      "value": "0.10",
+      "source_url": "https://www.incometaxindia.gov.in/documents/20117/13428530/notification-22-2026%2B1.pdf/4fb75298-2d6d-e61d-bf57-1a7195245db3?t=1773992643469",
+      "status": "unverified",
+      "legal_1961": "10(13A), Rule 2A",
+      "legal_2025": "Schedule III, item 11 / Rule 279",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "hra_metros": {
+      "value": [
+        "Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Chennai",
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Ahmedabad"
+      ],
+      "source_url": "https://www.incometaxindia.gov.in/documents/20117/13428530/notification-22-2026%2B1.pdf/4fb75298-2d6d-e61d-bf57-1a7195245db3?t=1773992643469",
+      "status": "unverified",
+      "legal_1961": "10(13A), Rule 2A",
+      "legal_2025": "Schedule III, item 11 / Rule 279",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "hp_standard_rate": {
+      "value": "0.30",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "24(a)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "hp_self_cap": {
+      "value": "200000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "24(b)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "hp_self_lower_cap": {
+      "value": "30000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "24(b)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    },
+    "hp_setoff_cap": {
+      "value": "200000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "status": "unverified",
+      "legal_1961": "71(3A)",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": "TY planning only: crosswalk and current-year implementation await approval."
+    }
+  }
+}

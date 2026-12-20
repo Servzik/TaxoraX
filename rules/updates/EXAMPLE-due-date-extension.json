@@ -1,0 +1,13 @@
+{
+  "format": "itr-local-rules-update/1",
+  "pack": "ay2026-27",
+  "title": "EXAMPLE ONLY: CBDT extends the ITR-3 / ITR-4 due date",
+  "published": "2026-08-20",
+  "source_url": "https://www.incometaxindia.gov.in/Pages/communications/circulars.aspx",
+  "changes": {
+    "business_due": {
+      "value": "2026-09-15",
+      "note": "Example only. Replace with the real circular number and date before applying."
+    }
+  }
+}

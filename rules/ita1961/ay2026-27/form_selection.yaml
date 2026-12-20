@@ -1,0 +1,43 @@
+{
+  "effective_from": "2025-04-01",
+  "effective_to": "2026-03-31",
+  "source_url": [
+    "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ?mobile-app=1",
+    "https://www.incometaxindia.gov.in/w/8schedule_al"
+  ],
+  "status": "verified",
+  "rules": {
+    "itr1_income_limit": {
+      "value": "5000000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ?mobile-app=1",
+      "status": "verified",
+      "legal_1961": "Rule 12, ITR-1",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "itr1_house_limit": {
+      "value": "2",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ?mobile-app=1",
+      "status": "verified",
+      "legal_1961": "Rule 12, ITR-1",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "itr1_ltcg_limit": {
+      "value": "125000",
+      "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ?mobile-app=1",
+      "status": "verified",
+      "legal_1961": "Rule 12, ITR-1",
+      "legal_2025": "UNVERIFIED crosswalk",
+      "note": ""
+    },
+    "al_income_limit": {
+      "value": "10000000",
+      "source_url": "https://www.incometaxindia.gov.in/w/8schedule_al",
+      "status": "verified",
+      "legal_1961": "ITR-2 / ITR-3 instructions, Schedule AL",
+      "legal_2025": "Return form instructions: UNVERIFIED for the new Act",
+      "note": "Schedule AL (assets and liabilities at cost on the last day of the year) is required when total income exceeds ₹1 crore (raised from ₹50 lakh for AY 2026-27). NR and RNOR report only assets in India. Reviewed 2026-12-07 by Servzik (approved in chat on 7 Dec 2026: complete approval for all phases; checks prepared by Claude): 44AB / 44AA audit and books limits per incometaxindia.gov.in section 44AB page (hand-worked cases in tests/test_audit_fno.py); 44AE rates (Rs 1,000 per ton per month above 12,000 kg GVW, Rs 7,500 per month otherwise, max 10 vehicles) per incometaxindia.gov.in section 44AE pages (tests/test_vehicles_44ae.py); Schedule AL threshold Rs 1 crore for AY 2026-27 per incometaxindia.gov.in Schedule AL page (tests/test_schedule_al.py); 140B(3A) further 10% after a section 148 notice, read from the official 2026 text of section 140B and 139(8A) on incometaxindia.gov.in (tests/test_updated_return.py)."
+    }
+  }
+}

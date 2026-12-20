@@ -1,0 +1,107 @@
+{
+ "source": "Income Tax Department e-filing portal, Income & Tax Calculator (eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calculator), checked 2026-12-07 with synthetic amounts",
+ "act": "Income Tax Act 2025",
+ "year": "Tax Year 2026-27",
+ "cases": [
+  {
+   "id": "basic_7L",
+   "calculator": "basic",
+   "taxable": "700000",
+   "age": "under60",
+   "new": "0",
+   "old": "54600"
+  },
+  {
+   "id": "basic_12L",
+   "calculator": "basic",
+   "taxable": "1200000",
+   "age": "under60",
+   "new": "0",
+   "old": "179400"
+  },
+  {
+   "id": "basic_13L",
+   "calculator": "basic",
+   "taxable": "1300000",
+   "age": "under60",
+   "new": "78000",
+   "old": "210600"
+  },
+  {
+   "id": "basic_17_25L",
+   "calculator": "basic",
+   "taxable": "1725000",
+   "age": "under60",
+   "new": "150800",
+   "old": "343200"
+  },
+  {
+   "id": "basic_25L",
+   "calculator": "basic",
+   "taxable": "2500000",
+   "age": "under60",
+   "new": "343200",
+   "old": "585000"
+  },
+  {
+   "id": "basic_50_1L",
+   "calculator": "basic",
+   "taxable": "5010000",
+   "age": "under60",
+   "new": "1133600",
+   "old": "1375400"
+  },
+  {
+   "id": "basic_9L_senior",
+   "calculator": "basic",
+   "taxable": "900000",
+   "age": "senior",
+   "new": "0",
+   "old": "93600"
+  },
+  {
+   "id": "basic_9L_super_senior",
+   "calculator": "basic",
+   "taxable": "900000",
+   "age": "super_senior",
+   "new": "0",
+   "old": "83200"
+  },
+  {
+   "id": "advance_12_1L_rebate_relief",
+   "calculator": "advance",
+   "taxable": "1210000",
+   "age": "under60",
+   "new": "10400",
+   "detail": {
+    "normal_tax": "61500",
+    "rebate": "51500",
+    "cess": "400"
+   }
+  },
+  {
+   "id": "advance_50_1L_surcharge_relief",
+   "calculator": "advance",
+   "taxable": "5010000",
+   "age": "under60",
+   "new": "1133600",
+   "detail": {
+    "surcharge": "7000",
+    "cess": "43600"
+   }
+  },
+  {
+   "id": "advance_1_001Cr_surcharge_relief",
+   "calculator": "advance",
+   "taxable": "10010000",
+   "age": "under60",
+   "new": "2961920",
+   "detail": {
+    "surcharge": "265000",
+    "cess": "113920"
+   }
+  }
+ ],
+ "not_comparable": "The basic calculator shows 30,89,268 / 33,67,338 at 1,00,10,000 because it skips surcharge marginal relief there (its note says to use the advance calculator for marginal relief). The advance calculator gives 29,61,920, matching this app.",
+ "due_date_shown": "31-Jul-2027 u/s 263(1)"
+}

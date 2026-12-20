@@ -1,0 +1,10 @@
+status: PROVISIONAL
+effective_from: '2026-04-01'
+effective_to: '2027-03-31'
+source_url: https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns
+upload_json_enabled: false
+coverage: planning computations only
+review_required:
+  - Official Tax Year 2026-27 ITR forms, JSON schema and validation rules
+  - Approved 2025-Act section and form crosswalk
+
